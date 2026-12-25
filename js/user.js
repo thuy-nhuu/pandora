@@ -1,27 +1,25 @@
-let mockUserData = [
-  {
-    fullName: "admin",
-    email: "admin@gmail.com",
-    password: "adm123",
-    dob: "2000-01-01",
-  },
-];
+// Đường dẫn tính từ file HTML gọi script (các file HTML đều nằm trong thư mục html/)
+const jsonUrl = "../js/users.json";
 
-function loadUserData() {
+async function loadUserData() {
   let userData = JSON.parse(localStorage.getItem("userList"));
 
   if (!userData) {
-    userData = mockUserData;
-    localStorage.setItem("userList", JSON.stringify(mockUserData));
+    try {
+      const response = await fetch(jsonUrl);
+      userData = await response.json();
+    } catch (error) {
+      console.error("Không thể đọc file users.json:", error);
+      userData = [];
+    }
+    localStorage.setItem("userList", JSON.stringify(userData));
   }
 
-  console.log(userData);
   return userData;
 }
 
 function getCurrentUser() {
-  let currentUser = JSON.parse(localStorage.getItem("currentUser"))
-  return currentUser
+  return JSON.parse(localStorage.getItem("currentUser"));
 }
-export { loadUserData };
-export { getCurrentUser };
+
+export { loadUserData, getCurrentUser };

@@ -1,7 +1,5 @@
 import { loadUserData } from "./user.js";
 
-let localUserData = loadUserData();
-
 let fullNameError = document.getElementById("name-error");
 let emailError = document.getElementById("email-error");
 let passwordError = document.getElementById("password-error");
@@ -11,6 +9,7 @@ const registerForm = document.getElementById("registerForm");
 
 function validateRegister(name, email, password, confirm, dob) {
   let valid = true;
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   fullNameError.textContent = "";
   emailError.textContent = "";
@@ -24,6 +23,10 @@ function validateRegister(name, email, password, confirm, dob) {
   }
   if (!email) {
     emailError.textContent = "Vui lòng nhập email.";
+    valid = false;
+  } else if (!emailRegex.test(email)) {
+    emailError.textContent =
+      "Email không đúng định dạng (ví dụ: ten@gmail.com).";
     valid = false;
   }
   if (!password) {
@@ -48,7 +51,7 @@ function validateRegister(name, email, password, confirm, dob) {
   return valid;
 }
 
-function handleRegister(event) {
+async function handleRegister(event) {
   event.preventDefault();
 
   let name = registerForm.fullName.value.trim();
@@ -57,7 +60,9 @@ function handleRegister(event) {
   let confirm = registerForm.confirmPassword.value;
   let dob = registerForm.dob.value;
 
-  if (validateRegister(name, email, password, confirm, dob) == true) {
+  if (validateRegister(name, email, password, confirm, dob)) {
+    let localUserData = await loadUserData();
+
     for (let i = 0; i < localUserData.length; i++) {
       if (email === localUserData[i].email) {
         emailError.textContent = "Email này đã được sử dụng.";
