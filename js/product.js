@@ -98,4 +98,4 @@ function createProductCard(product) {
 }
 
 // Gọi hàm để chạy (Tải dữ liệu từ 'products.json' và đưa vào id 'productList')
-renderProductHomepage("../js script/products.json", "productList");
+renderProductHomepage("../js/products.json", "productList");

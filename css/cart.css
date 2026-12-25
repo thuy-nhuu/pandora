@@ -1,0 +1,305 @@
+:root {
+  --primary: #864d61;
+  --primary-container: #ffb7ce;
+  --on-primary-container: #7b4458;
+  --primary-fixed-dim: #fab3ca;
+  --background: #fbf9f8;
+  --on-background: #1b1c1c;
+  --surface: #fbf9f8;
+  --on-surface: #1b1c1c;
+  --surface-variant: #e4e2e1;
+  --on-surface-variant: #514347;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f6f3f2;
+  --tertiary-fixed: #e6e5b9;
+  --secondary-container: #e1e1f5;
+  --on-secondary-container: #626374;
+  --secondary-fixed-dim: #c5c5d8;
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --outline-variant: #d5c2c6;
+  --inverse-surface: #303030;
+  --inverse-on-surface: #f3f0f0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--on-background);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display,
+.font-display-lg,
+.font-headline-lg,
+.font-headline-md,
+.font-headline-lg-mobile {
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.font-label,
+.font-label-caps {
+  font-family: "Space Mono", monospace;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.font-accent-script {
+  font-family: "Epilogue", sans-serif;
+  font-weight: 500;
+}
+
+.luvy-btn-primary {
+  background-color: var(--primary);
+}
+
+.luvy-primary {
+  color: var(--primary);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  font-size: 2rem;
+}
+
+.nav-link-luvy {
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.nav-link-luvy:hover,
+.nav-link-luvy.active {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.nav-icons {
+  gap: 0.25rem;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+.sticker-shadow {
+  box-shadow: 4px 4px 0px 0px var(--on-surface);
+}
+
+.sticker-shadow-sm {
+  box-shadow: 2px 2px 0px 0px var(--on-surface);
+}
+
+.floating,
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(2deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.icon-btn {
+  width: 40px;
+  height: 40px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  border: 0;
+
+  background: transparent;
+  color: #864d61;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.icon-btn:hover, .icon-btn.active {
+  color: #864d61;
+  transform: scale(1.1);
+}
+
+.cart-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  font-size: 10px;
+  font-weight: bold;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--on-surface);
+}
+
+.item-card {
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--on-surface);
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 4px 6px 0px 0px #1b1c1c;
+}
+
+.qty-adjuster {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--surface-variant);
+  border: 1px solid var(--on-surface);
+  border-radius: 9999px;
+  height: 40px;
+  padding: 0 4px;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-btn:hover {
+  background-color: var(--surface-container-lowest);
+}
+
+.summary-card {
+  background-color: var(--primary-fixed-dim);
+  border: 1px solid var(--on-surface);
+  border-radius: 2rem;
+  padding: 2rem;
+  position: sticky;
+  top: 7rem;
+}
+
+.btn-checkout {
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  border: 2px solid var(--on-surface);
+  border-radius: 9999px;
+  padding: 1rem;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 4px 6px 0px 0px #1b1c1c;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-checkout:hover {
+  transform: translateY(-4px);
+  box-shadow: 4px 8px 0px 0px #1b1c1c;
+}
+
+.btn-checkout:active {
+  transform: translateY(4px);
+  box-shadow: 0px 0px 0px 0px #1b1c1c;
+}
+
+.progress-custom {
+  height: 3rem;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--on-surface);
+  border-radius: 9999px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-bar-custom {
+  background-color: var(--primary-fixed-dim);
+  border-right: 1px solid var(--on-surface);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 1rem;
+}
+
+.progress-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  mix-blend-mode: hard-light;
+  z-index: 10;
+}
+
+.wishlist-empty {
+  background-color: var(--surface-container-low);
+  border: 2px dashed var(--outline-variant);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s;
+}
+
+.wishlist-empty:hover {
+  border-color: var(--primary-container);
+}
+
+footer {
+  background-color: var(--secondary-container);
+  border-top: 1px solid var(--on-surface);
+  border-radius: 1rem 1rem 0 0;
+  margin-top: auto;
+}
+
+.footer-link {
+  color: var(--on-secondary-container);
+  opacity: 0.8;
+  text-decoration: none;
+  transition: transform 0.2s, color 0.2s;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.footer-link:hover {
+  color: var(--primary);
+  transform: translateX(4px);
+}

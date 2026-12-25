@@ -1,5 +1,8 @@
-{
-    "users": [
-        
-    ]
-}
+[
+  {
+    "fullName": "Lương Thùy Như",
+    "email": "tnhup2.2011@gmail.com",
+    "password": "adm123",
+    "dob": "2011-10-20"
+  }
+]

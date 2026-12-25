@@ -20,33 +20,49 @@ const server = http.createServer((req, res) => {
     let body = "";
     req.on("data", (chunk) => (body += chunk.toString()));
     req.on("end", () => {
-      const newUser = JSON.parse(body);
+      try {
+        const newUser = JSON.parse(body);
 
-      // Đọc file users.json hiện tại
-      fs.readFile(USERS_FILE, "utf8", (err, data) => {
-        let users = [];
-        if (!err && data) {
-          users = JSON.parse(data);
-        }
-
-        // Thêm người dùng mới và GHI ĐÈ LẠI FILE users.json
-        users.push(newUser);
-        fs.writeFile(USERS_FILE, JSON.stringify(users, null, 2), (writeErr) => {
-          if (writeErr) {
-            res.writeHead(500, { "Content-Type": "application/json" });
-            return res.end(JSON.stringify({ message: "Lỗi ghi file!" }));
+        // Đọc file users.json hiện tại
+        fs.readFile(USERS_FILE, "utf8", (err, data) => {
+          let users = [];
+          try {
+            if (!err && data.trim()) {
+              users = JSON.parse(data);
+            }
+          } catch (e) {
+            users = [];
           }
-          res.writeHead(200, { "Content-Type": "application/json" });
-          res.end(JSON.stringify({ message: "Đã ghi vào users.json!" }));
+
+          // Thêm người dùng mới và GHI ĐÈ LẠI FILE users.json
+          users.push(newUser);
+          fs.writeFile(
+            USERS_FILE,
+            JSON.stringify(users, null, 2),
+            (writeErr) => {
+              if (writeErr) {
+                res.writeHead(500, { "Content-Type": "application/json" });
+                return res.end(JSON.stringify({ message: "Lỗi ghi file!" }));
+              }
+              res.writeHead(200, { "Content-Type": "application/json" });
+              res.end(JSON.stringify({ message: "Đã ghi vào users.json!" }));
+            },
+          );
         });
-      });
+      } catch (parseErr) {
+        res.writeHead(400, { "Content-Type": "application/json" });
+        res.end(JSON.stringify({ message: "Dữ liệu gửi lên không hợp lệ!" }));
+      }
     });
     return;
   }
 
   // 2. Phục vụ các file HTML, CSS, JS, JSON của trang web
   let filePath = req.url === "/" ? "/index.html" : req.url;
-  let fullPath = path.join(__dirname, decodeURIComponent(filePath.split("?")[0]));
+  let fullPath = path.join(
+    __dirname,
+    decodeURIComponent(filePath.split("?")[0]),
+  );
   let ext = path.extname(fullPath);
 
   fs.readFile(fullPath, (err, content) => {
