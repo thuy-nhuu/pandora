@@ -1,0 +1,67 @@
+{
+  "productList": [
+    {
+      "id": 1,
+      "short_name": "Hoa tai Bướm trắng",
+      "full_name": "Hoa Tai Mạ Vàng Hồng 14k - Bướm Trắng",
+      "price": 3799000,
+      "color": ["#dea78e", "#eae7e7"],
+      "description": "Lấy cảm hứng từ loài bướm – biểu tượng của sự chuyển hóa, tự do và vẻ đẹp mong manh nhưng đầy sức sống, đôi bông tai này nhắc nhở rằng mỗi hành trình thay đổi đều mang đến một phiên bản rực rỡ hơn của chính bạn.",
+      "material": "Mạ vàng hồng 14k: Sắc hồng ấm áp, được mạ bền bỉ kết hợp với lõi hợp kim đặc biệt của Pandora.",
+      "size": "Cubic Zirconia: Hoàn hảo và tràn đầy ánh sáng đa sắc, được yêu thích bởi độ lấp lánh đa chiều tuyệt vời.",
+      "exchanges": "Miễn phí giao hàng tiêu chuẩn cho đơn từ 3,000,000₫. Luôn kèm theo hộp đựng siêu dễ thương. Nhận đổi trả trong vòng 30 ngày kể từ ngày nhận hàng cho sản phẩm chưa qua sử dụng, còn nguyên hộp.",
+      "care": "Tránh để phụ kiện tiếp xúc với nước, lotion và nước hoa để luôn sáng bóng. Cất trong túi PANDORA đi kèm khi không sử dụng.",
+      "image": [
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_284264c01_v2_rgb_7c3a1a22548745e784bb571b3592e30d_master.png",
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_284264c01_rgb_5855c265673e4b35bb9980edfce78e75_master.png",
+        "https://cdn.hstatic.net/products/200000103143/gtrpnt_2026q2d_timeless_go_con_ic_pdp_rgp_asia_model_single_08_1x1_rgb_f7b3ae6a5b5041d0bae8a0e95a299b89_master.png",
+        "https://cdn.hstatic.net/products/200000103143/gtrpnt_2026q2d_timeless_go_con_ic_pdp_rgp_asia_model_styled_03_1x1_rgb_70d760b6b07c4d1f887ad1ca2f86b188_master.png"
+      ],
+      "reviews": 128,
+      "rating": 5.0,
+      "new": true
+    },
+    {
+      "id": 2,
+      "short_name": "Dây chuyền Bướm trắng",
+      "full_name": "Dây chuyền Mạ Vàng 14k - Bướm Trắng",
+      "price": 5999000,
+      "color": ["#ffdf5a", "#ffffff"],
+      "description": "Thiết kế vòng cổ nổi bật với mặt dây chuyền hình bướm nhỏ xinh, được chế tác từ hợp kim mạ vàng 14K và đính đá lấp lánh. Sự kết hợp giữa tông vàng ấm áp và những viên đá trong suốt tạo nên vẻ ngoài sang trọng, tinh tế và đầy nữ tính. Đặc biệt, mặt dây chuyền được thiết kế để trượt dọc theo sợi dây, tạo sự linh hoạt và duyên dáng khi đeo.",
+      "material": "Cubic Zirconia: trong suốt cắt kiểu marquise-cut/round brilliant-cut, đính 2 chấu (2 prong-set).",
+      "size": "Chiều dài dây: 45 cm, có thể điều chỉnh xuống 41,50 cm và 38 cm.",
+      "exchanges": "Miễn phí giao hàng tiêu chuẩn cho đơn từ 3,000,000₫. Luôn kèm theo hộp đựng siêu dễ thương. Nhận đổi trả trong vòng 30 ngày kể từ ngày nhận hàng cho sản phẩm chưa qua sử dụng, còn nguyên hộp.",
+      "care": "Tránh để phụ kiện tiếp xúc với nước, lotion và nước hoa để luôn sáng bóng. Cất trong túi PANDORA đi kèm khi không sử dụng.",
+      "image": [
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_364267c01_rgb_5fa40bb11271422f893b9a01679a7732_master.png",
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_364267c01_v3_rgb_784d945af8df44bc8372ae585209cb46_master.png",
+        "https://cdn.hstatic.net/products/200000103143/trpnt_2025q4g_collection_timeless_go_ac_fgss_giftset_in_box_03_rgb__1__e9eb81d86fc5481d98b063fdb16fce41_master.png",
+        "https://cdn.hstatic.net/products/200000103143/trpnt_2025q4g_collection_timeless_go_ac_tp_pdp_model_single_08_1x1_rgb_42e23c7220824469a3a3e36f204aa161_master.png"
+      ],
+      "reviews": 82,
+      "rating": 4.8,
+      "new": false
+    },
+    {
+      "id": 3,
+      "short_name": "Charm bạc Bướm trắng",
+      "full_name": "Charm bạc Trái Tim & Cánh Bướm Tráng Men Hồng Gắn Kết",
+      "price": 1299000,
+      "color": ["#ffffff", "#e2cad2"],
+      "description": "Lấy cảm hứng từ sự tự do của cánh bướm và sự nồng cháy của trái tim, món trang sức này tôn vinh những mối thâm tình sâu sắc—nơi hai tâm hồn cùng hòa quyện để tạo nên một thế giới trọn vẹn. Đây là món quà hoàn hảo dành cho người đã khiến trái tim bạn biết bay bổng và tìm thấy bến đỗ bình yên.",
+      "material": "Bạc Sterling: Kim loại đặc trưng được yêu thích bởi độ sáng bóng tuyệt vời và vẻ ngoài hiện đại.",
+      "size": "Tráng men (Enamel): Kỹ thuật phủ màu thủ công giúp tạo độ sâu, độ bóng và sắc hồng bền bỉ cho cánh bướm.",
+      "exchanges": "Miễn phí giao hàng tiêu chuẩn cho đơn từ 3,000,000₫. Luôn kèm theo hộp đựng siêu dễ thương. Nhận đổi trả trong vòng 30 ngày kể từ ngày nhận hàng cho sản phẩm chưa qua sử dụng, còn nguyên hộp.",
+      "care": "Tránh để phụ kiện tiếp xúc với nước, lotion và nước hoa để luôn sáng bóng. Cất trong túi PANDORA đi kèm khi không sử dụng.",
+      "image": [
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_794475c01_rgb_23677875afe64a44995cd09738c0bc3f_master.png",
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_794475c01_v2_rgb_13f4977ab47c478bb2cef02df244aecb_master.png",
+        "https://cdn.hstatic.net/products/200000103143/pngtrpnt_794475c01_v3_rgb_a08c1240d3294fcda221ecc24638ad19_master.png",
+        "https://cdn.hstatic.net/products/200000103143/2026q2c_collection_moments_go_con_ic_pdp_premd_model_single_15_rgb_1x1_1f4ac6b14f8f46edb9cafe0003a4e9ce_master.png"
+      ],
+      "reviews": 148,
+      "rating": 5.0,
+      "new": false
+    }
+  ]
+}

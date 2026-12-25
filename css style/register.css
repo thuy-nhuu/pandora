@@ -1,0 +1,687 @@
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+  --primary: #864d61;
+  --primary-light: #ffb7ce;
+  --background: #fbf9f8;
+  --surface: #ffffff;
+  --text: #1b1c1c;
+  --text-muted: #626374;
+  --secondary-bg: #e1e1f5;
+  --cream: #fdf5e6;
+}
+
+/* =========================================================
+   BODY
+========================================================= */
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+/* =========================================================
+   FONTS
+========================================================= */
+
+.font-display {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.font-label {
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   ANNOUNCEMENT BAR
+========================================================= */
+.luvy-btn {
+  border: 2px solid #1b1c1c;
+  border-radius: 50rem;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 600;
+  transition: 0.2s ease;
+  box-shadow: 4px 4px 0 #1b1c1c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.luvy-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 6px 6px 0 #1b1c1c;
+}
+
+.luvy-btn-primary {
+  background-color: #864d61;
+  color: white;
+}
+
+.luvy-btn-primary:hover {
+  background-color: #864d61;
+  color: white;
+}
+
+.luvy-btn-outline {
+  background-color: white;
+  color: #1b1c1c;
+}
+
+.luvy-btn-outline:hover {
+  background-color: #e1e1f5;
+  color: #1b1c1c;
+}
+
+/* =========================
+   Navbar
+   ========================= */
+
+.navbar-brand {
+  color: #864d61 !important;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 1;
+  transition: 0.2s ease;
+}
+
+.navbar-brand:hover {
+  color: #864d61 !important;
+  transform: scale(1.03);
+}
+
+/* ---------- Nav links ---------- */
+
+.nav-link-luvy {
+  color: #514347 !important;
+  padding: 6px 0;
+  font-size: 15px;
+  text-decoration: none;
+  display: inline-block;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.nav-link-luvy:hover {
+  color: #864d61 !important;
+  transform: scale(1.05);
+}
+
+.nav-link-luvy.active {
+  color: #864d61 !important;
+  font-weight: 1000;
+}
+
+/* ---------- Icons ---------- */
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  border: 0;
+
+  background: transparent;
+  color: #864d61;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.icon-btn:hover, .icon-btn.active {
+  color: #864d61;
+  transform: scale(1.1);
+}
+
+/* ---------- Hamburger ---------- */
+
+.navbar-toggler {
+  width: 40px;
+  height: 40px;
+
+  padding: 0;
+  margin-right: 10px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #1b1c1c;
+  border-radius: 50%;
+
+  color: #864d61;
+  background-color: #fbf9f8;
+
+  box-shadow: 2px 2px 0 #1b1c1c;
+
+  transition: 0.2s ease;
+}
+
+.navbar-toggler:hover {
+  box-shadow: 3px 3px 0 #1b1c1c;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 2px 2px 0 #1b1c1c;
+}
+/* =========================================================
+   SIGNUP SECTION
+========================================================= */
+
+.signup-section {
+  padding: 70px 0;
+  min-height: 700px;
+
+  display: flex;
+  align-items: center;
+}
+
+/* =========================================================
+   COMMON CARD
+========================================================= */
+
+.signup-brand-card,
+.signup-form-card {
+  height: 100%;
+
+  border: 1px solid var(--text);
+  border-radius: 1rem;
+
+  box-shadow: 4px 4px 0 var(--text);
+}
+
+/* =========================================================
+   LEFT BRAND CARD
+========================================================= */
+
+.signup-brand-card {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 600px;
+
+  padding: 40px 30px;
+
+  background-color: var(--cream);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+/* ---------- Logo ---------- */
+
+.signup-logo {
+  font-family: "Parisienne", cursive;
+  font-size: 85px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  text-decoration: none;
+
+  background: linear-gradient(to right, #4a0404, #800020, #a52a2a);
+
+  background-clip: text;
+  color: transparent;
+
+  transition: transform 0.2s ease;
+}
+
+.signup-logo:hover {
+  transform: scale(1.04);
+}
+
+/* ---------- Script ---------- */
+
+.signup-script {
+  margin-top: 15px;
+  margin-bottom: 45px;
+
+  font-family: "Epilogue", sans-serif;
+  font-size: 20px;
+
+  color: #d81b60;
+
+  line-height: 1.5;
+}
+
+/* ---------- Intro ---------- */
+
+.signup-intro {
+  max-width: 300px;
+}
+
+.signup-intro h2 {
+  margin-bottom: 20px;
+
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+
+  color: #800020;
+}
+
+.signup-intro p {
+  margin: 0;
+
+  color: #d81b60;
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ---------- Sticker ---------- */
+
+.signup-sticker {
+  margin-top: 40px;
+
+  padding: 12px 25px;
+
+  border: 2px solid var(--text);
+  border-radius: 999px;
+
+  background-color: var(--surface);
+
+  box-shadow: 3px 3px 0 var(--text);
+
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+
+  transition: 0.2s ease;
+}
+
+.signup-sticker:hover {
+  transform: translateY(-3px);
+  box-shadow: 5px 5px 0 var(--text);
+}
+
+/* =========================================================
+   DECORATIONS
+========================================================= */
+
+.signup-deco {
+  position: absolute;
+
+  opacity: 0.2;
+
+  pointer-events: none;
+}
+
+.deco-heart {
+  top: 25px;
+  left: 25px;
+
+  color: var(--primary-light);
+
+  font-size: 70px;
+}
+
+.deco-star {
+  top: 80px;
+  right: 30px;
+
+  color: #cfcda3;
+
+  font-size: 55px;
+}
+
+.deco-big-star {
+  right: 20px;
+  bottom: 15px;
+
+  color: var(--primary-light);
+
+  font-size: 100px;
+
+  opacity: 0.25;
+}
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.signup-form-card {
+  padding: 45px;
+
+  background-color: var(--surface);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ---------- Heading ---------- */
+
+.signup-title {
+  margin-bottom: 10px;
+
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+
+  color: var(--text);
+}
+
+.signup-subtitle {
+  margin: 0;
+
+  color: var(--text-muted);
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.form-label {
+  margin-bottom: 8px;
+
+  color: var(--text);
+}
+
+/* ---------- Inputs ---------- */
+
+.form-control {
+  min-height: 48px;
+
+  padding: 0.7rem 1.2rem;
+
+  border: 1px solid var(--text);
+  border-radius: 999px;
+
+  background-color: var(--surface);
+
+  color: var(--text);
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.form-control::placeholder {
+  color: #999;
+}
+
+.form-control:focus {
+  border-color: var(--text);
+
+  background-color: var(--surface);
+
+  box-shadow:
+    0 0 0 4px rgba(255, 183, 206, 0.45),
+    3px 3px 0 rgba(27, 28, 28, 0.15);
+
+  outline: none;
+}
+
+/* ---------- Checkbox ---------- */
+
+.form-check-input {
+  border: 1px solid var(--text);
+
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.form-check-input:focus {
+  border-color: var(--primary);
+
+  box-shadow: 0 0 0 4px rgba(255, 183, 206, 0.4);
+}
+
+.form-check-label {
+  color: var(--text-muted);
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.form-check-label a {
+  color: var(--primary);
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.form-check-label a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   SIGNUP BUTTON
+========================================================= */
+
+.signup-submit {
+  min-height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border: 2px solid var(--text);
+  border-radius: 999px;
+
+  background-color: var(--primary);
+  color: white;
+
+  box-shadow: 4px 4px 0 var(--text);
+
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+
+  transition: 0.2s ease;
+}
+
+.signup-submit:hover {
+  color: white;
+
+  background-color: #764254;
+
+  transform: translateY(-3px);
+
+  box-shadow: 6px 6px 0 var(--text);
+}
+
+.signup-submit:active {
+  transform: translate(2px, 2px);
+
+  box-shadow: 2px 2px 0 var(--text);
+}
+.invalid-feedback {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 100%;
+  min-height: 18px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #ff4d4f;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  z-index: 9999;
+}
+
+/* =========================================================
+   LOGIN LINK
+========================================================= */
+
+.login-text {
+  color: var(--text-muted);
+
+  font-size: 14px;
+}
+
+.login-text a {
+  color: var(--primary);
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   MOBILE LOGO
+========================================================= */
+
+.mobile-logo {
+  color: var(--primary);
+
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+
+  letter-spacing: -0.04em;
+
+  text-decoration: none;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer-link {
+  color: #626374;
+  opacity: 0.8;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #864d61;
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+.footer-logo {
+  display: inline-block;
+
+  color: var(--primary);
+
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+
+  transition: 0.2s ease;
+}
+
+.footer-logo:hover {
+  color: var(--primary);
+  transform: scale(1.03);
+}
+
+
+/* =========================================================
+   FLOAT ANIMATION
+========================================================= */
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 991.98px) {
+  .signup-section {
+    padding: 50px 0;
+  }
+
+  .signup-form-card {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .signup-section {
+    padding: 35px 0;
+  }
+
+  .signup-form-card {
+    padding: 30px 22px;
+
+    box-shadow: 4px 4px 0 var(--text);
+  }
+
+  .signup-title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-brand {
+    font-size: 1.7rem;
+  }
+
+  .nav-icons .icon-btn:nth-child(1),
+  .nav-icons .icon-btn:nth-child(2) {
+    display: none;
+  }
+
+  .signup-section {
+    padding: 25px 0;
+  }
+
+  .signup-form-card {
+    padding: 25px 18px;
+  }
+
+  .signup-title {
+    font-size: 24px;
+  }
+
+  .signup-submit {
+    font-size: 18px;
+  }
+}

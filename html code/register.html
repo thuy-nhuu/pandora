@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PANDORA | Register</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Epilogue:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Mono:wght@700&family=Parisienne&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css style/register.css" />
+  </head>
+
+  <body>
+    <!-- Freeship -->
+
+    <div
+      class="luvy-btn-primary text-white text-center py-2 font-label border-bottom"
+    >
+      FREESHIP CHO ĐƠN TỪ 3,000,000₫ ✿
+    </div>
+
+    <!-- Navbar -->
+
+    <nav
+      class="navbar navbar-expand-lg sticky-top border-bottom border-dark"
+      style="background-color: #fbf9f8; box-shadow: 4px 4px 0 #1b1c1c"
+    >
+      <div class="container px-3 px-md-4">
+        <button
+          class="navbar-toggler order-first"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Mở menu"
+        >
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+
+        <!-- Logo -->
+        <a
+          class="navbar-brand font-display luvy-primary"
+        >
+          PANDORA
+        </a>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto gap-lg-3">
+            <li class="nav-item">
+              <a href="../html code/homepage.html" class="nav-link-luvy">
+                Trang chủ
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="../html code/shop.html" class="nav-link-luvy">
+                Cửa hàng
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#" class="nav-link-luvy"> Bộ sưu tập </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#" class="nav-link-luvy"> Hàng mới về </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#" class="nav-link-luvy"> Ưu đãi </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#" class="nav-link-luvy"> Về PANDORA </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Icons -->
+        <div class="d-flex align-items-center nav-icons">
+          <a href="#" class="icon-btn" title="Tìm kiếm">
+            <span class="material-symbols-outlined"> search </span>
+          </a>
+
+          <a href="#" class="icon-btn" title="Yêu thích">
+            <span class="material-symbols-outlined"> favorite </span>
+          </a>
+
+          <a href="#" class="icon-btn" title="Giỏ hàng">
+            <span class="material-symbols-outlined"> shopping_bag </span>
+          </a>
+
+          <a href="../html code/pro5.html" class="icon-btn active" title="Tài khoản">
+            <span class="material-symbols-outlined"> account_circle </span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main -->
+
+    <main class="signup-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10">
+            <div class="row g-4 align-items-stretch">
+              <!-- Khung trái -->
+
+              <div class="col-md-5">
+                <div class="signup-brand-card">
+                  <!-- Decorative Icons -->
+
+                  <span
+                    class="material-symbols-outlined signup-deco deco-heart float"
+                  >
+                    favorite
+                  </span>
+
+                  <span
+                    class="material-symbols-outlined signup-deco deco-star float"
+                  >
+                    star
+                  </span>
+
+                  <!-- Brand -->
+
+                  <a class="signup-logo"> Pandora </a>
+
+                  <p class="signup-script">stay cute, always.</p>
+
+                  <!-- Text -->
+
+                  <div class="signup-intro">
+                    <h2>WELCOME, LOVELY</h2>
+
+                    <p>Unlock exclusive drops, cute rewards & more!</p>
+                  </div>
+
+                  <!-- Decoration -->
+
+                  <div class="signup-sticker">MAKE IT YOURS</div>
+
+                  <span
+                    class="material-symbols-outlined signup-deco deco-big-star float"
+                  >
+                    star
+                  </span>
+                </div>
+              </div>
+
+              <!-- Khung phải -->
+
+              <div class="col-md-7">
+                <div class="signup-form-card">
+
+                  <!-- Heading -->
+
+                  <div class="mb-4">
+                    <h1 class="signup-title">Tạo tài khoản</h1>
+
+                    <p class="signup-subtitle">
+                      Sẵn sàng gia nhập PANDORA? Tạo tài khoản ngay nhé!
+                    </p>
+                  </div>
+
+                  <!-- Form -->
+
+                  <form novalidate id="registerForm">
+                    <!-- Full Name -->
+
+                    <div class="mb-3">
+                      <label for="fullName" class="form-label font-label">
+                        HỌ VÀ TÊN
+                      </label>
+
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Tên của bạn"
+                        minlength="2"
+                        required
+                      />
+                      <span class="invalid-feedback" id="name-error"></span>
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="mb-3">
+                      <label for="email" class="form-label font-label">
+                        EMAIL
+                      </label>
+
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                      />
+                      <span class="invalid-feedback" id="email-error"></span>
+                    </div>
+
+                    <!-- Password -->
+
+                    <div class="row g-3 mb-3">
+                      <div class="col-sm-6">
+                        <label for="password" class="form-label font-label">
+                          MẬT KHẨU
+                        </label>
+
+                        <input
+                          type="password"
+                          class="form-control"
+                          id="password"
+                          name="password"
+                          placeholder="••••••••"
+                          minlength="6"
+                          maxlength="18"
+                          required
+                        />
+                        <span class="invalid-feedback" id="password-error"></span>
+                      </div>
+
+                      <div class="col-sm-6">
+                        <label
+                          for="confirmPassword"
+                          class="form-label font-label"
+                        >
+                          XÁC NHẬN
+                        </label>
+
+                        <input
+                          type="password"
+                          class="form-control"
+                          id="confirmPassword"
+                          name="confirmPassword"
+                          placeholder="••••••••"
+                          minlength="6"
+                          maxlength="18"
+                          required
+                        />
+                        <span class="invalid-feedback" id="confirm-error"></span>
+                      </div>
+                    </div>
+
+                    <!-- Date of Birth -->
+
+                    <div class="mb-4">
+                      <label for="dob" class="form-label font-label">
+                        NGÀY SINH
+                      </label>
+
+                      <input
+                        type="date"
+                        class="form-control"
+                        id="dob"
+                        name="dob"
+                        required
+                      />
+                      <span class="invalid-feedback" id="dob-error"></span>
+                    </div>
+
+                    <!-- Terms -->
+
+                     
+
+                    <!-- Submit -->
+
+                    <button class="signup-submit w-100" id="registerBtn">
+                      Tạo tài khoản
+
+                      <span class="material-symbols-outlined">
+                        arrow_forward
+                      </span>
+                    </button>
+                  </form>
+
+                  <!-- Login -->
+
+                  <div class="login-text text-center mt-4">
+                    Đã có tài khoản?
+
+                    <a href="../html code/signin.html"> Đăng nhập </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+
+    <footer
+      class="p-4 px-md-5 py-5 mt-5 border-top border-dark position-relative overflow-hidden"
+      style="
+        background-color: #e1e1f5;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+      "
+    >
+      <!-- Decorative Star -->
+      <span
+        class="material-symbols-outlined position-absolute top-0 end-0 m-4 opacity-25 float"
+        style="color: #864d61; font-size: 4rem"
+      >
+        star
+      </span>
+
+      <div class="container">
+        <div class="row g-4">
+          <!-- Logo + Copyright -->
+
+          <div class="col-md-3 d-flex flex-column justify-content-between">
+            <a
+              class="footer-logo font-display text-decoration-none"
+              style="color: #864d61; font-size: 2rem"
+            >
+              PANDORA
+            </a>
+
+            <p class="font-label mt-4 mb-0 opacity-75" style="color: #626374">
+              © 2026 PANDORA ACCESSORIES.
+            </p>
+          </div>
+
+          <!-- Footer Links -->
+
+          <div class="col-md-9">
+            <div class="row g-4">
+              <!-- Shop -->
+
+              <div class="col-6 col-sm-4 d-flex flex-column gap-2">
+                <a href="../html code/shop.html" class="footer-link">
+                  Cửa hàng
+                </a>
+
+                <a href="collection.html" class="footer-link"> Bộ sưu tập </a>
+
+                <a href="new.html" class="footer-link"> Hàng mới về </a>
+
+                <a href="offers.html" class="footer-link"> Ưu đãi </a>
+              </div>
+
+              <!-- About -->
+
+              <div class="col-6 col-sm-4 d-flex flex-column gap-2">
+                <a href="about.html" class="footer-link"> Về chúng tôi </a>
+
+                <a href="contact.html" class="footer-link"> Liên hệ </a>
+              </div>
+
+              <!-- Support -->
+
+              <div class="col-12 col-sm-4 d-flex flex-column gap-2">
+                <a href="#" class="footer-link"> Vận chuyển </a>
+
+                <a href="#" class="footer-link"> Đổi trả </a>
+
+                <a href="#" class="footer-link"> Câu hỏi thường gặp </a>
+
+                <a href="#" class="footer-link"> Hướng dẫn chọn size </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="../js script/user.js"></script>
+    <script type="module" src="../js script/register.js"></script>
+  </body>
+</html>
