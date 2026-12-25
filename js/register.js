@@ -61,14 +61,14 @@ async function handleRegister(event) {
   let dob = registerForm.dob.value;
 
   if (validateRegister(name, email, password, confirm, dob)) {
-    let localUserData = await loadUserData();
+    let jsonUserData = await loadUserData();
 
-    for (let i = 0; i < localUserData.length; i++) {
-      if (email === localUserData[i].email) {
+    for (let i = 0; i < jsonUserData.length; i++) {
+      if (email === jsonUserData[i].email) {
         emailError.textContent = "Email này đã được sử dụng.";
         return;
       }
-      if (name === localUserData[i].fullName) {
+      if (name === jsonUserData[i].fullName) {
         fullNameError.textContent = "Tên người dùng đã tồn tại.";
         return;
       }
@@ -81,13 +81,15 @@ async function handleRegister(event) {
       dob: dob,
     };
 
-    localUserData.push(newUser);
-    localStorage.setItem("userList", JSON.stringify(localUserData));
-    alert("Đăng kí thành công!");
-    window.location.href = "./signin.html";
-  } else {
-    console.log("Đăng kí không thành công! Vui lòng kiểm tra lại thông tin.");
+    const isSaved = await saveToUsersJson(newUser);
+    if (isSaved) {
+      alert("Đăng kí thành công và đã lưu vào users.json!");
+      window.location.href = "./signin.html";
+    } else {
+      alert("Lỗi: Không thể ghi vào file users.json!");
+    }
   }
 }
+
 
 registerForm.addEventListener("submit", handleRegister);
