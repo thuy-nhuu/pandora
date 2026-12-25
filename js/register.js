@@ -1,4 +1,4 @@
-import { loadUserData } from "./user.js";
+import { loadUserData, saveToUsersJson } from "./user.js";
 
 let fullNameError = document.getElementById("name-error");
 let emailError = document.getElementById("email-error");
@@ -90,6 +90,5 @@ async function handleRegister(event) {
     }
   }
 }
-
 
 registerForm.addEventListener("submit", handleRegister);

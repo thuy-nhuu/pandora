@@ -46,7 +46,7 @@ const server = http.createServer((req, res) => {
 
   // 2. Phục vụ các file HTML, CSS, JS, JSON của trang web
   let filePath = req.url === "/" ? "/index.html" : req.url;
-  let fullPath = path.join(__dirname, decodeURIComponent(filePath));
+  let fullPath = path.join(__dirname, decodeURIComponent(filePath.split("?")[0]));
   let ext = path.extname(fullPath);
 
   fs.readFile(fullPath, (err, content) => {
